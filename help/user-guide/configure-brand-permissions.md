@@ -67,7 +67,7 @@ Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/e
 
 1. 「**[!UICONTROL 保存]**」をクリックします。 Admin Consoleは、新しく作成されたグループの名前が付いた&#x200B;_新しいグループ_ ポップアップを開きます。
 
-_エンタープライズおよびTeams管理ガイド_&#x200B;の「[ ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)」を参照してください。
+_エンタープライズおよびTeams管理ガイド_&#x200B;の「[&#x200B; ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)」を参照してください。
 
 ## 手順2：製品プロファイルのユーザーグループへの割り当て {#step-2-assign-a-genstudio-system-manager-profile-to-the-user-group}
 
@@ -101,7 +101,7 @@ System Manager製品プロファイルを使用して、グループにブラン
 
 1. Select ユーザーグループの名前。 _このユーザーグループにユーザーを追加_ ポップアップが開きます。
 
-1. ユーザー名または電子メールアドレスを使用して、新規または既存のユーザーを追加します。 既存のユーザーの名前またはメールアドレスを入力すると、このAdobe組織に属する既知のユーザーの名前に一致する名前がこのフィールドに自動的に入力されます。 ユーザーグループの管理について詳しくは、_エンタープライズおよびTeams管理ガイド_&#x200B;の[ ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)を参照してください。
+1. ユーザー名または電子メールアドレスを使用して、新規または既存のユーザーを追加します。 既存のユーザーの名前またはメールアドレスを入力すると、このAdobe組織に属する既知のユーザーの名前に一致する名前がこのフィールドに自動的に入力されます。 ユーザーグループの管理について詳しくは、_エンタープライズおよびTeams管理ガイド_&#x200B;の[&#x200B; ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)を参照してください。
 
 グループにユーザーを追加しても、手順5のプロジェクト招待は置き換えられません。
 
@@ -109,7 +109,7 @@ System Manager製品プロファイルを使用して、グループにブラン
 
 ブランドを含むプロジェクトを選択します。 既存のプロジェクトを利用するか、必要に応じて、チームの作業用にプロジェクトを作成します。 特定のプロジェクト名は必要ありません。
 
-_エンタープライズおよびチーム管理ガイド_&#x200B;の「[ プロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)」を参照してください。
+_エンタープライズおよびチーム管理ガイド_&#x200B;の「[&#x200B; プロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)」を参照してください。
 
 ## 手順5：ユーザーグループをプロジェクトに招待する
 
@@ -127,4 +127,4 @@ System Manager製品プロファイルを持つグループを、メンバーが
 
 目的のユーザーがグループに属し、エディターが正しいプロジェクトにアクセスできることを確認します。 その後、[!DNL GenStudio for Performance Marketing]でそのプロジェクトを選択して、ブランドを作成、編集、公開できます。
 
-プロジェクトの選択については[ プロジェクトの操作](work-with-projects.md)、ブランドガイダンスについては[ ブランド ](guidelines/brands.md)、製品の役割とプロジェクトへのアクセスの違いについては[ ユーザーの役割と権限](user-roles.md#project-access)を参照してください。
+プロジェクトの選択については[&#x200B; プロジェクトの操作](work-with-projects.md)、ブランドガイダンスについては[&#x200B; ブランド &#x200B;](guidelines/brands.md)、製品の役割とプロジェクトへのアクセスの違いについては[&#x200B; ユーザーの役割と権限](user-roles.md#project-access)を参照してください。
