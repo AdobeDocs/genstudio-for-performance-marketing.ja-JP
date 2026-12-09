@@ -43,14 +43,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '1002'
-ht-degree: 100%
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
+workflow-type: tm+mt
+source-wordcount: '1061'
+ht-degree: 94%
 ---
 # Adobe GenStudio for Performance Marketing Insights
 
 Adobe GenStudio for Performance Marketing [!DNL Insights] は、データに基づいた決定を支援できるコンテンツパフォーマンスに関する高度な分析とインサイトを提供します。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、パフォーマンスを確認するプロジェクトを選択します。 プロジェクト範囲ビューでは、そのプロジェクトに割り当てられたか、[!DNL GenStudio for Performance Marketing]全体で使用可能な接続アカウントを使用します。 レポートフィルターと日付範囲を確認します。 接続されたアカウントの割り当ては、インサイトとアクティベーションの両方に適用されます。 ビューの可用性は、組織の有効なエクスペリエンスによって異なる場合があります。 「[ プロジェクト間でアカウントを接続しました](/help/user-guide/work-with-projects.md#connected-accounts-across-projects)」を参照してください。
 
 [!DNL Insights] ダッシュボードから、次の操作を実行できます。
 

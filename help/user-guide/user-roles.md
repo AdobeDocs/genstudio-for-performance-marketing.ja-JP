@@ -36,20 +36,22 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 1155
-ht-degree: 12%
-
+source-wordcount: '1366'
+ht-degree: 10%
 ---
-
 # ユーザーの役割と権限
 
 最新のマーケティングキャンペーンを構築、展開するには、さまざまな責任とスキルセットを持つ関係者の間でのコラボレーションが必要です。 _ユーザーの役割_&#x200B;は、GenStudio for Performance Marketingのさまざまな機能への関係者のアクセスを制御します。 割り当てられたユーザーの役割によって、このプラットフォームを使用して実行できるタスクが決まります。 Adobe システム管理者は、Adobe Admin ConsoleのGenStudio製品プロファイルのロールにあなたを割り当てます。 割り当てられた役割がウェルカムメールに記載されます。
 
 >[!NOTE]
 >
->ユーザーがこれらのロールにプロビジョニングされる前に、Adobe Admin ConsoleでAdobe システム管理者を指定して、1回限りのセットアップ タスクを実行する必要があります。 このAdobe管理者ロールは、Adobe Admin Consoleのコンテキストでのみ機能します。 GenStudio for Performance Marketingのプラットフォームインターフェイスでは役割を果たしません。 System managerの使用権限を必要とするAdobe システム管理者は、Adobe Admin ConsoleでGenStudio system managerとしてプロビジョニングする必要があります。 [GenStudio for Performance Marketingのプロビジョニング &#x200B;](product-provisioning.md)を参照してください。
+>このページの管理説明とデフォルトの権限テーブルでは、プロジェクトベースのアクセス制御を持たない組織について説明しています。 有効な組織の場合は、[ プロジェクトのコンテキストとアクセス ](#project-access)も確認してください。 従来の説明を、完全なプロジェクトスコープの認証モデルとして使用しないでください。
+
+>[!NOTE]
+>
+>ユーザーがこれらのロールにプロビジョニングされる前に、Adobe Admin ConsoleでAdobe システム管理者を指定して、1回限りのセットアップ タスクを実行する必要があります。 このAdobe管理者ロールは、Adobe Admin Consoleのコンテキストでのみ機能します。 GenStudio for Performance Marketingのプラットフォームインターフェイスでは役割を果たしません。 System managerの使用権限を必要とするAdobe システム管理者は、Adobe Admin ConsoleでGenStudio system managerとしてプロビジョニングする必要があります。 [GenStudio for Performance Marketingのプロビジョニング ](product-provisioning.md)を参照してください。
 
 ## Adobe system administratorとGenStudio system managerの比較
 
@@ -59,7 +61,7 @@ ht-degree: 12%
 
 **GenStudio system manager**&#x200B;は、GenStudio for Performance Marketing内のパワーユーザーですが、Adobe Admin Consoleでタスクを実行する権限はありません。 このSystem Manager ロールにはGenStudio製品ライセンスが必要で、[Adobe GenStudio for Performance Marketing製品説明](https://helpx.adobe.com/jp/legal/product-descriptions/adobe-genstudio-for-performance-marketing---product-description.html)のPower Userに対応しています。 GenStudioのシステムマネージャーは、[!DNL Brands]、[!DNL Persona]、[!DNL Product]の作成、削除、更新、公開など、GenStudio for Performance Marketingの機能に対する完全な使用権限を持っています。 [Adobe GenStudio for Performance Marketing製品の説明](https://helpx.adobe.com/jp/legal/product-descriptions/adobe-genstudio-for-performance-marketing---product-description.html)では、GenStudio ユーザーロールが製品ライセンスにどのように関連しているかを説明しています。
 
-_エンタープライズおよびTeams管理ガイド_&#x200B;の[管理ロール &#x200B;](https://helpx.adobe.com/jp/enterprise/using/admin-roles.html#enterprise)を参照してください。
+_エンタープライズおよびTeams管理ガイド_&#x200B;の[管理ロール ](https://helpx.adobe.com/enterprise/using/admin-roles.html#enterprise)を参照してください。
 
 ## 使用権限
 
@@ -73,15 +75,15 @@ _使用権限_&#x200B;は、特定のタスクを実行し、保護されたリ�
 
 GenStudio for Performance Marketingのユーザーロールには、次の3つのタイプがあります。 権限は、これらの各ユーザータイプに合わせて調整され、マーケティング組織における各ユーザーの責任をサポートします。 ユーザーの役割には、次の3つのタイプがあります。
 
-* **GenStudio エディター**&#x200B;は、GenStudio for Performance Marketingの生成AI機能を使用して、マーケティングキャンペーンアセットを作成し、コンテンツのレビューと承認をリクエストし、このコンテンツの承認済みドラフトを公開します。 エディターがアセットを[!DNL Content]に保存すると、すべてのGenStudio for Performance Marketing ユーザーがアセットにアクセスして使用できます。 GenStudio エディターはGenStudio for Performance Marketingのパワーユーザーです。
+* **GenStudio エディター**&#x200B;は、[!DNL GenStudio for Performance Marketing]を使用して、マーケティングキャンペーンアセットを作成し、コンテンツのレビューと承認をリクエストし、このコンテンツの承認済みドラフトを公開します。 プロジェクトベースのアクセス制御を持つ組織では、アセットを[!DNL Content]に保存しても、組織内のすべてのユーザーがアセットを利用できるわけではありません。 エディターは[!DNL GenStudio for Performance Marketing]のパワーユーザーです。
 
 * **GenStudioの共同作業者**&#x200B;は、最も幅広いGenStudio for Performance Marketing ユーザーです。 共同作業者はコンテンツを表示して承認することができ、生成するコンテンツが組織のニーズや基準に合致するようにするためのワークフローの重要な部分です。 GenStudioの共同作業者は、GenStudio for Performance Marketingの&#x200B;_共同作業者ユーザー_&#x200B;です。
 
-* **GenStudio システムマネージャー**&#x200B;は、GenStudio for Performance Marketing内で最も幅広い使用権限または権限を持っています。 システムマネージャーは、キャンペーンアセットの制作と展開に関する基本的なガードレールを確立するという、オンボーディングの重要なタスクを実行します。 システムマネージャーは、[&#x200B; ブランドガイドライン &#x200B;](./guidelines/overview.md)などのブランドおよび組織固有の情報をアップロードすることで、これらのガードレールを実装します。 システム マネージャーには[!DNL Brands]を作成および公開する権限がありますが、ユーザー管理権限はありません。 GenStudioのシステムマネージャーは、GenStudio for Performance Marketingのパワーユーザーです。
+* **GenStudio システムマネージャー**&#x200B;は、GenStudio for Performance Marketing内で最も幅広い使用権限または権限を持っています。 システムマネージャーは、キャンペーンアセットの制作と展開に関する基本的なガードレールを確立するという、オンボーディングの重要なタスクを実行します。 システムマネージャーは、[ ブランドガイドライン ](./guidelines/overview.md)などのブランドおよび組織固有の情報をアップロードすることで、これらのガードレールを実装します。 システム マネージャーには[!DNL Brands]を作成および公開する権限がありますが、ユーザー管理権限はありません。 GenStudioのシステムマネージャーは、GenStudio for Performance Marketingのパワーユーザーです。
 
 ### GenStudio エディター
 
-_エディター_&#x200B;またはコンテンツ作成者には、GenStudio for Performance Marketing [!DNL Brands]、[!DNL Campaigns]および[!DNL Content]のアセットを作成するために必要なコア権限があります。 パワーユーザーは、作成したアセットを編集したり削除したりすることもできます。 GenStudio for Performance Marketingでは、数百ものコンテンツをすばやく制作できます。 こうした利用者は、コンテンツフラグメントやエクスペリエンス全体を生成して、特定のマーケティングキャンペーンのニーズに対応する、承認済みコンテンツの個別の要素を調整することができます。
+_エディター_&#x200B;またはコンテンツ制作者は、ブランドガイドラインとキャンペーンリソースを使用して、マーケティングアセットとエクスペリエンスを作成します。 プロダクトロールは、ブランドの作成または公開権限を付与しません。 [!DNL GenStudio for Performance Marketing]は、数百のコンテンツの迅速な作成をサポートしています。 こうした利用者は、コンテンツフラグメントやエクスペリエンス全体を生成して、特定のマーケティングキャンペーン用に承認済みコンテンツを調整することができます。
 
 編集者は、_プロンプト_&#x200B;を通じてGenStudio for Performance Marketingの生成AI テクノロジーを操作します。 カンバスのプロンプトドロワーには、特定のキャンペーンのガイドラインのコンテキストにプロンプトを配置するツールが用意されています。 その結果、生成されたコンテンツの品質と成功は、一部は、組織がアップロードしたブランドガイドラインの品質とプロンプトの特異性に依存します。 [効果的なプロンプトの作成](effective-prompts.md)を参照してください。
 
@@ -99,7 +101,7 @@ _エディター_&#x200B;またはコンテンツ作成者には、GenStudio for
 | [!DNL Reviews and approvals] | はい | はい | はい | はい |
 | [!DNL Templates] | いいえ | いいえ | いいえ | はい |
 
-GenStudio システム マネージャーは、エディターに[!DNL Brand]の編集と削除の権限を付与できます。
+プロジェクト ベースのアクセス制御を持たない組織では、GenStudio システム マネージャーは[!DNL Brand]を編集および削除する権限を編集者に付与できます。
 
 ### GenStudioの共同作業者
 
@@ -123,7 +125,7 @@ _共同作業者_&#x200B;は、GenStudio for Performance Marketingでアセッ�
 
 ### GenStudioの管理者
 
-_GenStudio system manager_&#x200B;は、GenStudio for Performance Marketing内で最も強力な権限セットを持っています。 これらのパワーユーザーは、キャンペーンアセットの作成と展開のための基本的なガードレールを確立するという重要なオンボーディングタスクを実行します。 システムマネージャーは、[&#x200B; ブランドガイドライン &#x200B;](./guidelines/overview.md)などのブランドおよび組織固有の情報をアップロードすることで、これらのガードレールを実装します。 システム マネージャーには[!DNL Brands]を作成および公開する権限がありますが、ユーザー管理権限はありません。
+_GenStudio system manager_&#x200B;は、GenStudio for Performance Marketing内で最も強力な権限セットを持っています。 これらのパワーユーザーは、キャンペーンアセットの作成と展開のための基本的なガードレールを確立するという重要なオンボーディングタスクを実行します。 システムマネージャーは、[ ブランドガイドライン ](./guidelines/overview.md)などのブランドおよび組織固有の情報をアップロードすることで、これらのガードレールを実装します。 システム マネージャーには[!DNL Brands]を作成および公開する権限がありますが、ユーザー管理権限はありません。
 
 次の表に、デフォルトのシステムマネージャー権限を示します。
 
@@ -141,3 +143,20 @@ _GenStudio system manager_&#x200B;は、GenStudio for Performance Marketing内�
 また、システムマネージャーはテンプレートをアップロードできます。
 
 事前設定タスクの概要については、[Adobe GenStudio for Performance Marketingの基本を学ぶ](get-started.md)を参照してください。
+
+## プロジェクトのコンテキストとアクセス {#project-access}
+
+プロジェクトベースのアクセス制御が有効になっている組織の場合、製品の役割をプロジェクトまたは特定の項目へのアクセスから区別します。 製品ロールは、製品の機能を記述します。プロジェクトおよびアイテムへのアクセスは、実行できる作業のコンテキストを提供します。 上記のデフォルトテーブルを、プロジェクト範囲の権限の完全な説明として使用しないでください。
+
+次の個別のアクセスの概念を管理者と確認します。
+
+| コンセプト | 確認すべきこと |
+| --- | --- |
+| 製品の使用権限 | ユーザーが[!DNL GenStudio for Performance Marketing]へのアクセス権を持っているかどうか。 |
+| 製品の役割 | ユーザーのシステムマネージャー、編集者、共同作業者の役割。 |
+| プロジェクトのアクセスと役割 | ユーザーがアクセスできるプロジェクトと、各プロジェクトで意図される権限。 |
+| アイテムへのアクセス | タスクに必要な特定のリソースへのアクセス |
+
+システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを確認できます。 これにより、これらのプロジェクト以外のユーザーがブランドを利用できるようになります。
+
+プロジェクト、アイテム、またはタスクが利用できない場合は、管理者に該当するアクセス権を確認するように依頼します。 日常的なガイダンスについては[ プロジェクトの操作](work-with-projects.md)を参照し、管理者の準備については[ プロジェクトベースのアクセス制御](migrate-project-access-control.md)に移行してください。

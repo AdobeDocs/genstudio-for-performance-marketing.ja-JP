@@ -29,14 +29,16 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '414'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '456'
+ht-degree: 90%
 ---
 # Adobe GenStudio for Performance Marketing [!DNL Content]
 
 GenStudio for Performance Marketing [!DNL Content] は、すべてのブランド承認済みアセット、エクスペリエンス、テンプレートを保存、検索、共有するための一元的な場所を提供します。 生成 AI を使用して、コンテンツの編集やリミックス、コンテンツの使用状況やセンチメントに関するインサイトの取得、既存アセットの更新や再利用を行うことができます。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のコンテンツを参照または管理する前に、[ アクティブなプロジェクト ](/help/user-guide/work-with-projects.md)を確認してください。 プロジェクトメンバーシップでは、各タスクのあらゆるアイテムや権限に自動的にアクセスできるわけではありません。 想定されるコンテンツが利用できない場合は、項目のアクセスを確認します。
 
 ## [!DNL Content] のユースケース
 

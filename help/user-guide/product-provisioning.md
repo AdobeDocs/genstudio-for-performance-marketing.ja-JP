@@ -22,16 +22,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 473
+source-wordcount: '595'
 ht-degree: 1%
-
 ---
-
 # Adobe GenStudio for Performance Marketingのプロビジョニング
 
-Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)で初期プロビジョニング タスクを実行します。 Admin Consoleから、Adobe システム管理者はGenStudio製品プロファイルにアクセスし、使用可能な製品ライセンスをユーザーに割り当てることができます。
+Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview)で初期プロビジョニング タスクを実行します。 Admin Consoleから、Adobe システム管理者はGenStudio製品プロファイルにアクセスし、使用可能な製品ライセンスをユーザーに割り当てることができます。
 
 >[!NOTE]
 >
@@ -47,7 +45,7 @@ Admin Consoleでは、商品プロファイルは、GenStudio for Performance Ma
 
 **GenStudio製品プロファイルにアクセスするには**
 
-1. ウェルカムメールの&#x200B;**開始** リンクをクリックして、[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)に移動します。
+1. ウェルカムメールの&#x200B;**開始** リンクをクリックして、[Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview)に移動します。
 
 1. Adobe IDを使用してAdmin Consoleにログインします。
 
@@ -55,7 +53,7 @@ Admin Consoleでは、商品プロファイルは、GenStudio for Performance Ma
 
 1. 「_製品_」タブに移動します。 このタブには、組織が購入したすべてのAdobe製品が表示されます。
 
-1. 商品リストから「**[!UICONTROL GenStudio]**」を選択します。 コンソールにはGenStudio製品プロファイルが表示され、組織が購入した製品ライセンスに関する重要な情報が表示されます。 また、これらのライセンスを管理するオプションも用意されています。
+1. 商品リストからSelect **[!UICONTROL GenStudio]**。 コンソールにはGenStudio製品プロファイルが表示され、組織が購入した製品ライセンスに関する重要な情報が表示されます。 また、これらのライセンスを管理するオプションも用意されています。
 
 これで、GenStudio for Performance Marketingにユーザーを（プロビジョニング）にライセンスを割り当てる準備が整いました。 間違った組織にログインした場合は、ユーザーに使用権限を割り当てる前に、正しい組織に切り替えてください。 組織を変更するには、右上隅にある組織名をクリックし、**GenStudio**&#x200B;組織を選択します。
 
@@ -75,12 +73,22 @@ Admin Consoleでのユーザーのプロビジョニングは、ユーザーに�
 * 企業のメールアドレス
 * ユーザーを割り当てる使用権限のタイプ
 
-GenStudio for Performance Marketing ユーザーロールの割り当てについて詳しくは、[&#x200B; ユーザーロールと権限](user-roles.md)を参照してください。
+GenStudio for Performance Marketing ユーザーロールの割り当てについて詳しくは、[ ユーザーロールと権限](user-roles.md)を参照してください。
 
 ユーザーを個別に追加することも、複数のユーザーのアカウント情報をインポートすることもできます。
 
-* [ユーザーを個別に管理](https://helpx.adobe.com/jp/enterprise/using/manage-users-individually.html#add-users)
+* [ユーザーを個別に管理](https://helpx.adobe.com/enterprise/using/manage-users-individually.html#add-users)
 
 * [複数ユーザーの管理/CSVの一括アップロード](https://helpx.adobe.com/jp/enterprise/using/bulk-upload-users.html)
 
 組織のGenStudio for Performance Marketingにユーザーをオンボーディングすると、GenStudio system managerは[組織のブランドガイドラインとメディアガイドラインを設定できます](get-started.md)。
+
+## プロジェクトベースのアクセス制御
+
+プロジェクトベースのアクセス制御に移行する企業の場合は、Adobeのアカウントチームと協力して、プロジェクトの設定とアクセスの確認を調整します。 製品のプロビジョニングは、組織をプロジェクトベースの業務に向けて準備する一部にすぎません。
+
+管理者の準備については、[ プロジェクトベースのアクセス制御への移行](migrate-project-access-control.md)を参照し、日常のプロジェクトの選択については[ プロジェクトの操作](work-with-projects.md)を参照してください。 上記の標準的な製品プロファイルを引き続き使用します。
+
+Admin Consoleでユーザーグループを確認する際は、**[!UICONTROL 割り当て済み製品プロファイル]**&#x200B;を使用して、プロファイルの割り当てを確認します。 次の例は、Project A Collaborators グループに割り当てられたCollaborators製品プロファイルを示しています。 グループ名は、実際の割り当てを確認する代わりにはなりません。
+
+![Adobe GenStudioの共同作業者のプロファイルを表示するプロジェクト A共同作業者の「割り当て済み製品プロファイル」タブ ](/help/assets/project-access-group-product-profile.png){width="700" zoomable="yes"}
