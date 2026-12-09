@@ -49,7 +49,7 @@ ht-degree: 3%
 >
 >このガイダンスは、プロジェクトベースのアクセス制御が有効になっている組織に適用されます。 組織が移行していない場合は、Adobe アカウントチームで該当する設定を確認します。
 
-Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview)でユーザーグループと製品プロファイルを管理します。 次の手順を使用して、グループを準備し、そのメンバーにブランドを管理するプロジェクトへのアクセス権を付与します。
+Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)でユーザーグループと製品プロファイルを管理します。 次の手順を使用して、グループを準備し、そのメンバーにブランドを管理するプロジェクトへのアクセス権を付与します。
 
 ## 手順1：ユーザーグループの作成
 
@@ -109,7 +109,7 @@ System Manager製品プロファイルを使用して、グループにブラン
 
 ブランドを含むプロジェクトを選択します。 既存のプロジェクトを利用するか、必要に応じて、チームの作業用にプロジェクトを作成します。 特定のプロジェクト名は必要ありません。
 
-_エンタープライズおよびチーム管理ガイド_&#x200B;の「[&#x200B; プロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)」を参照してください。
+_エンタープライズおよびチーム管理ガイド_&#x200B;の「[&#x200B; プロジェクトの管理](https://helpx.adobe.com/jp/enterprise/using/projects-in-business-storage.html)」を参照してください。
 
 ## 手順5：ユーザーグループをプロジェクトに招待する
 
