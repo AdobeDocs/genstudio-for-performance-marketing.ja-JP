@@ -40,7 +40,7 @@ GenStudio for Performance Marketing [!DNL Activate] は、Meta や LinkedIn な�
 
 有料広告チャネルに対して広告エクスペリエンスをアクティブ化する前に、GenStudio システムマネージャーまたはエディターでこのチャネルの広告アカウントを接続する必要があります。
 
-プロジェクトベースのアクセス制御が有効になっている場合は、エクスペリエンスのプロジェクトを確認し、そのプロジェクトに割り当てられている接続アカウントまたは[!DNL GenStudio for Performance Marketing]全体で使用可能な接続アカウントを使用します。 接続されたアカウントの割り当ては、インサイトとアクティベーションの両方に適用されます。 予想される接続アカウントが利用できない場合は、管理者にアクセスを確認してください。 「[ プロジェクト間でアカウントを接続しました](/help/user-guide/work-with-projects.md#connected-accounts-across-projects)」を参照してください。
+プロジェクトベースのアクセス制御が有効になっている場合は、エクスペリエンスのプロジェクトを確認し、そのプロジェクトに割り当てられている接続アカウントまたは[!DNL GenStudio for Performance Marketing]全体で使用可能な接続アカウントを使用します。 接続されたアカウントの割り当ては、インサイトとアクティベーションの両方に適用されます。 予想される接続アカウントが利用できない場合は、管理者にアクセスを確認してください。 「[&#x200B; プロジェクト間でアカウントを接続しました](/help/user-guide/work-with-projects.md#connected-accounts-across-projects)」を参照してください。
 
 ## アクティブ化の機能
 

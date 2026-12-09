@@ -73,7 +73,7 @@ Admin Consoleでのユーザーのプロビジョニングは、ユーザーに�
 * 企業のメールアドレス
 * ユーザーを割り当てる使用権限のタイプ
 
-GenStudio for Performance Marketing ユーザーロールの割り当てについて詳しくは、[ ユーザーロールと権限](user-roles.md)を参照してください。
+GenStudio for Performance Marketing ユーザーロールの割り当てについて詳しくは、[&#x200B; ユーザーロールと権限](user-roles.md)を参照してください。
 
 ユーザーを個別に追加することも、複数のユーザーのアカウント情報をインポートすることもできます。
 
@@ -87,8 +87,8 @@ GenStudio for Performance Marketing ユーザーロールの割り当てにつ�
 
 プロジェクトベースのアクセス制御に移行する企業の場合は、Adobeのアカウントチームと協力して、プロジェクトの設定とアクセスの確認を調整します。 製品のプロビジョニングは、組織をプロジェクトベースの業務に向けて準備する一部にすぎません。
 
-管理者の準備については、[ プロジェクトベースのアクセス制御への移行](migrate-project-access-control.md)を参照し、日常のプロジェクトの選択については[ プロジェクトの操作](work-with-projects.md)を参照してください。 上記の標準的な製品プロファイルを引き続き使用します。
+管理者の準備については、[&#x200B; プロジェクトベースのアクセス制御への移行](migrate-project-access-control.md)を参照し、日常のプロジェクトの選択については[&#x200B; プロジェクトの操作](work-with-projects.md)を参照してください。 上記の標準的な製品プロファイルを引き続き使用します。
 
 Admin Consoleでユーザーグループを確認する際は、**[!UICONTROL 割り当て済み製品プロファイル]**&#x200B;を使用して、プロファイルの割り当てを確認します。 次の例は、Project A Collaborators グループに割り当てられたCollaborators製品プロファイルを示しています。 グループ名は、実際の割り当てを確認する代わりにはなりません。
 
-![Adobe GenStudioの共同作業者のプロファイルを表示するプロジェクト A共同作業者の「割り当て済み製品プロファイル」タブ ](/help/assets/project-access-group-product-profile.png){width="700" zoomable="yes"}
+![Adobe GenStudioの共同作業者のプロファイルを表示するプロジェクト A共同作業者の「割り当て済み製品プロファイル」タブ &#x200B;](/help/assets/project-access-group-product-profile.png){width="700" zoomable="yes"}

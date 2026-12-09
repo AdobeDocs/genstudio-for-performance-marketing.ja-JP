@@ -47,9 +47,9 @@ ht-degree: 0%
 ---
 # 有料メディアアカウントへの接続
 
-_有料メディアアカウント_&#x200B;とは、企業が有料広告キャンペーンを管理および実行するサードパーティの広告プラットフォーム上のアカウントを指します。 ソーシャルメディアプラットフォームやディスプレイネットワークなどの有料チャネルを通じて、製品、サービス、ブランドを宣伝するために使用されます。 有料メディアアカウントをGenStudio for Performance Marketingに接続すると、データ交換を効率化し、[ インサイトでのキャンペーンのパフォーマンスを監視](/help/user-guide/insights/overview.md)して、[Activate](/help/user-guide/activation/overview.md)で新しい広告プレースメントを配信できます。
+_有料メディアアカウント_&#x200B;とは、企業が有料広告キャンペーンを管理および実行するサードパーティの広告プラットフォーム上のアカウントを指します。 ソーシャルメディアプラットフォームやディスプレイネットワークなどの有料チャネルを通じて、製品、サービス、ブランドを宣伝するために使用されます。 有料メディアアカウントをGenStudio for Performance Marketingに接続すると、データ交換を効率化し、[&#x200B; インサイトでのキャンペーンのパフォーマンスを監視](/help/user-guide/insights/overview.md)して、[Activate](/help/user-guide/activation/overview.md)で新しい広告プレースメントを配信できます。
 
-プロジェクトベースのアクセス制御が有効になっている場合は、[ アクティブなプロジェクト ](/help/user-guide/work-with-projects.md)と目的の接続アカウントを確認します。 接続されたアカウントは、1つ以上のプロジェクトに割り当てるか、[!DNL GenStudio for Performance Marketing]全体で利用できるようにすることができます。 これらの割り当ては、インサイトとアクティベーションの両方に適用されます。 [接続アカウントのプロジェクトへの割り当て](/help/user-guide/work-with-projects.md#assign-a-connected-account-to-projects)を参照してください。 必要な接続アカウントが利用できない場合は、管理者にアクセス権の確認を依頼してください。
+プロジェクトベースのアクセス制御が有効になっている場合は、[&#x200B; アクティブなプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)と目的の接続アカウントを確認します。 接続されたアカウントは、1つ以上のプロジェクトに割り当てるか、[!DNL GenStudio for Performance Marketing]全体で利用できるようにすることができます。 これらの割り当ては、インサイトとアクティベーションの両方に適用されます。 [接続アカウントのプロジェクトへの割り当て](/help/user-guide/work-with-projects.md#assign-a-connected-account-to-projects)を参照してください。 必要な接続アカウントが利用できない場合は、管理者にアクセス権の確認を依頼してください。
 
 ## データ収集
 

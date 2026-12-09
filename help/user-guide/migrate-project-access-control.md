@@ -17,7 +17,7 @@ ht-degree: 0%
 >
 >Adobeのアカウントチームと協力して、イネーブルメントと移行アプローチを調整しましょう。 このガイドは、プロジェクトベースのアクセス制御に移行する既存の組織に適用されます。すべての新しいデプロイメントには適用されません。
 
-日々のプロジェクトの選択、ドラフトの割り当て、および[!DNL Insights]のガイダンスについては、[ プロジェクトの操作](work-with-projects.md)を参照してください。 新しいデプロイメントでの製品アクセスの場合は、[製品プロビジョニング ](product-provisioning.md)から開始します。
+日々のプロジェクトの選択、ドラフトの割り当て、および[!DNL Insights]のガイダンスについては、[&#x200B; プロジェクトの操作](work-with-projects.md)を参照してください。 新しいデプロイメントでの製品アクセスの場合は、[製品プロビジョニング &#x200B;](product-provisioning.md)から開始します。
 
 ## 初期設定と移行の責任 {#bootstrap-and-migration-responsibilities}
 
@@ -62,13 +62,13 @@ Admin Consoleのプロジェクトリストは、既存のプロジェクトを�
 
 システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを参照できます。 プロジェクト間で参照しても、現在のプロジェクトにブランド参照が自動的に追加されるわけではありません。
 
-対応する管理タスクについては、[製品のプロビジョニング ](product-provisioning.md)、[ ユーザーの役割と権限](user-roles.md)および[ ビジネスストレージ内のプロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)を参照してください。
+対応する管理タスクについては、[製品のプロビジョニング &#x200B;](product-provisioning.md)、[&#x200B; ユーザーの役割と権限](user-roles.md)および[&#x200B; ビジネスストレージ内のプロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)を参照してください。
 
 **[!UICONTROL 人を招待]** ダイアログで、招待を送信する前に、選択したグループとプロジェクトの役割を確認します。 次の例は、編集者の招待とコメンターの招待を示しています。
 
-![ プロジェクト Aの編集者を選択し、「編集者として招待」ボタンをクリックしたユーザーを招待ダイアログ ](/help/assets/project-access-invite-editor-group.png){width="600" zoomable="yes"}
+![&#x200B; プロジェクト Aの編集者を選択し、「編集者として招待」ボタンをクリックしたユーザーを招待ダイアログ &#x200B;](/help/assets/project-access-invite-editor-group.png){width="600" zoomable="yes"}
 
-![ プロジェクト Aの共同作業者を選択し、コメンテーターとして招待ボタンを使用してユーザーを招待ダイアログ ](/help/assets/project-access-invite-commenter-group.png){width="600" zoomable="yes"}
+![&#x200B; プロジェクト Aの共同作業者を選択し、コメンテーターとして招待ボタンを使用してユーザーを招待ダイアログ &#x200B;](/help/assets/project-access-invite-commenter-group.png){width="600" zoomable="yes"}
 
 これらの例は、プロジェクトへの招待を示すもので、完全な製品権限マトリックスを示すものではありません。 目的の製品プロファイルとプロジェクトアクセスは、管理者と個別に確認します。
 
@@ -114,7 +114,7 @@ Admin Consoleのプロジェクトリストは、既存のプロジェクトを�
 
 ### 既存のドラフトを使用してユーザーを支援する
 
-Adobe Express キャンバス内に保持されているドラフトのオーナーに、各チームまたはキャンペーンに対して選択するプロジェクトを伝えます。 保留中のドラフトが&#x200B;**[!UICONTROL 最近]**&#x200B;に&#x200B;**[!UICONTROL 未割り当て]**&#x200B;として表示される場合、その所有者は[既存のドラフトをプロジェクト ](work-with-projects.md#assign-an-existing-draft-to-a-project)に割り当てる必要があります。
+Adobe Express キャンバス内に保持されているドラフトのオーナーに、各チームまたはキャンペーンに対して選択するプロジェクトを伝えます。 保留中のドラフトが&#x200B;**[!UICONTROL 最近]**&#x200B;に&#x200B;**[!UICONTROL 未割り当て]**&#x200B;として表示される場合、その所有者は[既存のドラフトをプロジェクト &#x200B;](work-with-projects.md#assign-an-existing-draft-to-a-project)に割り当てる必要があります。
 
 HTML テンプレートで作成された既存のエクスペリエンスのドラフトは保持されず、ストレージ移行後に使用できなくなります。 割り当て手順は、これらのドラフトには適用されません。
 

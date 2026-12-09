@@ -21,7 +21,7 @@ ht-degree: 0%
 
 <a id="work-with-insights"></a>
 
-[!UICONTROL  インサイト ]で作業する場合は、パフォーマンスを確認するプロジェクトを選択します。 プロジェクト範囲のビューでは、そのプロジェクトに割り当てられた、または[!DNL GenStudio for Performance Marketing]全体で使用可能な接続アカウントを使用します。 可用性の表示は、組織で有効になっているエクスペリエンスによって異なる場合があります。 [ インサイトの概要](insights/overview.md)を参照してください。
+[!UICONTROL &#x200B; インサイト &#x200B;]で作業する場合は、パフォーマンスを確認するプロジェクトを選択します。 プロジェクト範囲のビューでは、そのプロジェクトに割り当てられた、または[!DNL GenStudio for Performance Marketing]全体で使用可能な接続アカウントを使用します。 可用性の表示は、組織で有効になっているエクスペリエンスによって異なる場合があります。 [&#x200B; インサイトの概要](insights/overview.md)を参照してください。
 
 アクティブなプロジェクトには、プロジェクトスコープの作業のコンテキストが表示されます。 プロジェクトにアクセスしても、すべてのアイテムを編集するためのアクセス権や、すべてのアクションを実行するためのアクセス権は自動的には付与されません。
 
@@ -45,9 +45,9 @@ ht-degree: 0%
 
 次に、プロジェクト Aとプロジェクト Bの例を示します。
 
-左側のナビゲーションの下部にプロジェクト Aが表示されている![ コンテンツ Assets ビュー](/help/assets/project-access-content-project-a.png){width="700" zoomable="yes"}
+左側のナビゲーションの下部にプロジェクト Aが表示されている![&#x200B; コンテンツ Assets ビュー](/help/assets/project-access-content-project-a.png){width="700" zoomable="yes"}
 
-左側のナビゲーションの下部にプロジェクト Bが表示されている![ コンテンツ Assets ビュー](/help/assets/project-access-content-project-b.png){width="700" zoomable="yes"}
+左側のナビゲーションの下部にプロジェクト Bが表示されている![&#x200B; コンテンツ Assets ビュー](/help/assets/project-access-content-project-b.png){width="700" zoomable="yes"}
 
 1つのプロジェクトのみにアクセスできる場合、そのプロジェクト名はドロップダウンなしで表示されます。
 
@@ -78,13 +78,13 @@ ht-degree: 0%
 
 **[!UICONTROL プロジェクトの管理]** ダイアログには、接続されたアカウントのプロジェクト割り当てが表示されます。 この例では、WKND Travelはプロジェクト Aとプロジェクト Bに割り当てられ、**[!UICONTROL すべてのプロジェクト]**&#x200B;は選択されていません。
 
-![ プロジェクト Aとプロジェクト Bが選択されたWKND Travelのプロジェクト管理ダイアログ、すべてのプロジェクトの選択なし、キャンセルおよび保存ボタン ](/help/assets/project-access-connected-account-manage-projects.png){width="500" zoomable="yes"}
+![&#x200B; プロジェクト Aとプロジェクト Bが選択されたWKND Travelのプロジェクト管理ダイアログ、すべてのプロジェクトの選択なし、キャンセルおよび保存ボタン &#x200B;](/help/assets/project-access-connected-account-manage-projects.png){width="500" zoomable="yes"}
 
 アクセスできないプロジェクトとの既存の関連付けは保持されます。 接続されたアカウントをプロジェクトに割り当てても、そのプロジェクトのユーザーメンバーシップは付与されません。
 
 ## 公開ブランドと共有テンプレート
 
-招待されたプロジェクト間で公開されたブランドを参照できます。 現在のプロジェクトのブランドリストに別のプロジェクトのブランドを含めるには、[ プロジェクト間でのブランドの共有](#sharing-brands-across-projects)の説明に従って、参照を追加します。
+招待されたプロジェクト間で公開されたブランドを参照できます。 現在のプロジェクトのブランドリストに別のプロジェクトのブランドを含めるには、[&#x200B; プロジェクト間でのブランドの共有](#sharing-brands-across-projects)の説明に従って、参照を追加します。
 
 システムマネージャーは、アクセス権のあるあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 **[!UICONTROL ブランド]** ビューには、公開されたブランドガイドラインが表示されますが、現在のプロジェクト名は左側のナビゲーションに表示されたままになります。
 
@@ -107,12 +107,12 @@ ht-degree: 0%
 
    ドロップダウンでは、**[!UICONTROL 現在のプロジェクト]**&#x200B;と&#x200B;**[!UICONTROL すべてのプロジェクト]** ビューが分離されます。
 
-   ![すべてのプロジェクトグループで選択されたすべてのブランドを表示するブランドフィルタードロップダウン ](/help/assets/project-access-brands-all-projects-filter.png){width="550" zoomable="yes"}
+   ![すべてのプロジェクトグループで選択されたすべてのブランドを表示するブランドフィルタードロップダウン &#x200B;](/help/assets/project-access-brands-all-projects-filter.png){width="550" zoomable="yes"}
 
 1. 参照するブランドで&#x200B;**[!UICONTROL その他のアクション]**&#x200B;を開きます。
 1. Select **[!UICONTROL 参照]**&#x200B;を追加します。
 
-   ![ ブランドカードその他のアクションメニューに「参照を追加」が表示されている](/help/assets/project-access-brand-add-reference.png){width="550" zoomable="yes"}
+   ![&#x200B; ブランドカードその他のアクションメニューに「参照を追加」が表示されている](/help/assets/project-access-brand-add-reference.png){width="550" zoomable="yes"}
 
 この手順を開始する前に、選択したプロジェクトでブランドが参照されます。 **[!UICONTROL すべてのプロジェクト]**&#x200B;の下にある&#x200B;**[!UICONTROL すべてのブランド]**&#x200B;を選択すると、アクティブなプロジェクトではなくブランドリストが変更されます。
 
@@ -149,7 +149,7 @@ Adobe Express キャンバスの既存のドラフトは、ストレージの移
 
 ![このドラフトエクスペリエンスを、プロジェクト Bを宛先として命名し、キャンセルと割り当てボタンを表示するプロジェクト ダイアログに割り当てます。](/help/assets/project-access-assign-existing-draft.png){width="650" zoomable="yes"}
 
-管理者の準備、オブジェクトの依存関係、移行のセーフガードについては、別個の[ プロジェクトアクセス移行ガイド ](migrate-project-access-control.md)を使用してください。
+管理者の準備、オブジェクトの依存関係、移行のセーフガードについては、別個の[&#x200B; プロジェクトアクセス移行ガイド &#x200B;](migrate-project-access-control.md)を使用してください。
 
 ## 移行中に作業を続行
 

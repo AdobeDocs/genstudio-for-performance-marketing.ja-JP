@@ -58,9 +58,9 @@ ht-degree: 78%
 
 GenStudio for Performance Marketing [!DNL Create] は、Adobe GenAI の機能を活用して、マーケターや分散型チームが高パフォーマンスでブランドイメージに合致したエクスペリエンスを作成できるようにします。
 
-プロジェクトベースのアクセス制御が有効になっている場合は、リソースを選択してコンテンツを生成する前に、[ プロジェクトを選択します](/help/user-guide/work-with-projects.md)。 Adobe Express キャンバスの既存のドラフトは、ストレージの移行を通じて保持されます。 HTML テンプレートで作成された既存のエクスペリエンスのドラフトは保持されず、ストレージ移行後に使用できなくなります。 Adobe Express キャンバスで割り当てられたドラフトを再開するには、関連するプロジェクトを使用します。 「[!UICONTROL 未割り当て]」というラベルが付いた保持ドラフトについては、[既存のドラフトをプロジェクトに割り当てる](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project)を参照してください。
+プロジェクトベースのアクセス制御が有効になっている場合は、リソースを選択してコンテンツを生成する前に、[&#x200B; プロジェクトを選択します](/help/user-guide/work-with-projects.md)。 Adobe Express キャンバスの既存のドラフトは、ストレージの移行を通じて保持されます。 HTML テンプレートで作成された既存のエクスペリエンスのドラフトは保持されず、ストレージ移行後に使用できなくなります。 Adobe Express キャンバスで割り当てられたドラフトを再開するには、関連するプロジェクトを使用します。 「[!UICONTROL 未割り当て]」というラベルが付いた保持ドラフトについては、[既存のドラフトをプロジェクトに割り当てる](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project)を参照してください。
 
-![ ホームを作成 ](/help/assets/create-home.png){width="600" zoomable="yes"}
+![&#x200B; ホームを作成 &#x200B;](/help/assets/create-home.png){width="600" zoomable="yes"}
 
 [!DNL Create] ホームは、チャネルセクション（_所有メディア_、_有料メディア_、_コンテンツ_）と、利用可能な最近のドラフトと公開されたコンテンツに関する&#x200B;_最近の_ セクションに分かれています。 各チャネルセクションでは、特定のチャネルセットのコンテンツを作成できます。 例えば、_所有メディア_&#x200B;セクションに移動して、電子メールまたはバナーの作成を開始します。
 
@@ -76,78 +76,141 @@ GenStudio for Performance Marketing [!DNL Create] は、Adobe GenAI の機能を
 * [バナー](banner-experiences.md)
 * [画像](generate-assets.md)
 
-[ ガイドライン ](/help/user-guide/guidelines/overview.md)、[ コンテンツ ](/help/user-guide/content/overview.md)、[ キャンペーン ](/help/user-guide/campaigns/overview.md)、[ レビューと承認 ](/help/user-guide/approvals/overview.md)、[ アクティベーション ](/help/user-guide/activation/overview.md)、[ インサイト ](/help/user-guide/insights/overview.md) の機能に加えて、効果的なブランドに合わせ [!DNL Create] マーケティングコンテンツの作成を容易にします。
+[&#x200B; ガイドライン &#x200B;](/help/user-guide/guidelines/overview.md)、[&#x200B; コンテンツ &#x200B;](/help/user-guide/content/overview.md)、[&#x200B; キャンペーン &#x200B;](/help/user-guide/campaigns/overview.md)、[&#x200B; レビューと承認 &#x200B;](/help/user-guide/approvals/overview.md)、[&#x200B; アクティベーション &#x200B;](/help/user-guide/activation/overview.md)、[&#x200B; インサイト &#x200B;](/help/user-guide/insights/overview.md) の機能に加えて、効果的なブランドに合わせ [!DNL Create] マーケティングコンテンツの作成を容易にします。
 
-編集者とシステムマネージャーは [!DNL Create] に対するフルアクセス権を持ちます。 役割へのアクセス情報について詳しくは、[ ユーザーの役割と権限 ](/help/user-guide/user-roles.md) を参照してください。
+編集者とシステムマネージャーは [!DNL Create] に対するフルアクセス権を持ちます。 役割へのアクセス情報について詳しくは、[&#x200B; ユーザーの役割と権限 &#x200B;](/help/user-guide/user-roles.md) を参照してください。
 
 ## [!DNL Create] のユースケース
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-email-experience.md">
-      <img alt="新しいコンテンツを作成する" src="../../assets/icons/icon-create.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-email-experience.md">
-         <strong>電子メールエクスペリエンスの作成</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-meta-ad.md">
-      <img alt="Meta広告エクスペリエンスの作成" src="../../assets/icons/icon-addContent.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-meta-ad.md">
-         <strong>Meta広告エクスペリエンスを作成</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-linkedin.md">
-      <img alt="LinkedIn 広告エクスペリエンスの作成" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-linkedin.md">
-         <strong>LinkedIn広告エクスペリエンスを作成</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-display-ad.md">
-      <img alt="ディスプレイ広告エクスペリエンスを作成" src="../../assets/icons/icon-addTemplate.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-display-ad.md">
-         <strong> ディスプレイ広告エクスペリエンスの作成</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-banner-experience.md">
-      <img alt="バナーエクスペリエンスを作成" src="../../assets/icons/icon-search.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-banner-experience.md">
-         <strong> バナーエクスペリエンスの作成</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/generate-assets.md">
-      <img alt="画像の作成" src="../../assets/icons/icon-asset.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/generate-assets.md">
-         <strong>画像を生成</strong>
-         </a>
-      </div>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-email-experience.md">
+
+      <img alt="新しいコンテンツを作成する" src="../../assets/icons/icon-create.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-email-experience.md">
+
+         <strong>電子メールエクスペリエンスの作成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-meta-ad.md">
+
+      <img alt="Meta広告エクスペリエンスの作成" src="../../assets/icons/icon-addContent.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-meta-ad.md">
+
+         <strong>Meta広告エクスペリエンスを作成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-linkedin.md">
+
+      <img alt="LinkedIn 広告エクスペリエンスの作成" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-linkedin.md">
+
+         <strong>LinkedIn広告エクスペリエンスを作成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-display-ad.md">
+
+      <img alt="ディスプレイ広告エクスペリエンスを作成" src="../../assets/icons/icon-addTemplate.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-display-ad.md">
+
+         <strong> ディスプレイ広告エクスペリエンスの作成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-banner-experience.md">
+
+      <img alt="バナーエクスペリエンスを作成" src="../../assets/icons/icon-search.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-banner-experience.md">
+
+         <strong> バナーエクスペリエンスの作成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/generate-assets.md">
+
+      <img alt="画像の作成" src="../../assets/icons/icon-asset.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/generate-assets.md">
+
+         <strong>画像を生成</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+</tr>
+
 </table>
 
-GenStudio for Performance Marketingを使用すると、マーケターは **新しいマーケティングコンテンツを作成** できます。 このユースケースでは、定義済みの [ ガイドライン ](/help/user-guide/guidelines/overview.md) とインスピレーション画像を使用して、ブランドに合わせたコンテンツの作成に役立てます。
+GenStudio for Performance Marketingを使用すると、マーケターは **新しいマーケティングコンテンツを作成** できます。 このユースケースでは、定義済みの [&#x200B; ガイドライン &#x200B;](/help/user-guide/guidelines/overview.md) とインスピレーション画像を使用して、ブランドに合わせたコンテンツの作成に役立てます。
 
 ## [!DNL Create] 機能
 
@@ -157,21 +220,21 @@ GenStudio for Performance Marketingの様々なコンポーネントを統合し
 
 今日は何を作成しますか？_で生成するチャネルを選択し、_。 セクションでは、コンテンツ生成に使用できる、企業が承認したテンプレートにアクセスできます。 テンプレートを使用すると、コンテンツ制作プロセスを迅速に開始でき、定義済みのブランドアイデンティティとの整合性を維持できます。
 
-テンプレートは [ にアップロードおよび保存  [!DNL Content]](/help/user-guide/content/overview.md) され、[!DNL Create] からアクセスできます。
+テンプレートは [&#x200B; にアップロードおよび保存  [!DNL Content]](/help/user-guide/content/overview.md) され、[!DNL Create] からアクセスできます。
 
 ### パラメータ
 
 プロンプトドロワーでは、[!DNL Brands]、[!DNL Products]、[!DNL Personas] （ガイドライン）などの _パラメーター_ と [!DNL Content] （アセット）を追加して、生成されたエクスペリエンスを形作ることができます。
 
-これらの追加されたパラメーターは、生成プロセスに [ ガイドライン ](/help/user-guide/guidelines/overview.md) とアセットを挿入し、ブランドの包括的な ID に合わせてコンテンツをカスタマイズできるようにします。 GenStudio for Performance Marketingにガイドラインを追加し、コンテンツ作成プロセス中に使用することをお勧めします。ガイドラインは、ブランドに即した適切なコンテンツの作成を大幅に向上させます。
+これらの追加されたパラメーターは、生成プロセスに [&#x200B; ガイドライン &#x200B;](/help/user-guide/guidelines/overview.md) とアセットを挿入し、ブランドの包括的な ID に合わせてコンテンツをカスタマイズできるようにします。 GenStudio for Performance Marketingにガイドラインを追加し、コンテンツ作成プロセス中に使用することをお勧めします。ガイドラインは、ブランドに即した適切なコンテンツの作成を大幅に向上させます。
 
 _パラメーター_ 内のコンテンツ（アップロードまたは追加された画像アセット）は、生成されたバリアントで使用され、バリアント用に生成されたコピーコンテンツ（テキスト）に通知されます。 アセットをアップロードすることも、[!DNL Content] または接続された AEM Content Hub リポジトリに既に存在するアセットを選択することもできます。
 
 ### プロンプト
 
-[ 効果的なプロンプトの作成 ](/help/user-guide/effective-prompts.md) は、[!DNL Create] の生成プロセスの重要な部分です。
+[&#x200B; 効果的なプロンプトの作成 &#x200B;](/help/user-guide/effective-prompts.md) は、[!DNL Create] の生成プロセスの重要な部分です。
 
-AI で生成されたコンテンツを作成するには、生成するコンテキストまたはエクスペリエンスを記述した [ 説明プロンプト ](/help/user-guide/effective-prompts.md) と、[ ガイドライン ](/help/user-guide/guidelines/overview.md) および [_パラメーター_](#parameters) をプロンプトドロワーに入力し、「**[!UICONTROL 生成]**」をクリックします。
+AI で生成されたコンテンツを作成するには、生成するコンテキストまたはエクスペリエンスを記述した [&#x200B; 説明プロンプト &#x200B;](/help/user-guide/effective-prompts.md) と、[&#x200B; ガイドライン &#x200B;](/help/user-guide/guidelines/overview.md) および [_パラメーター_](#parameters) をプロンプトドロワーに入力し、「**[!UICONTROL 生成]**」をクリックします。
 
 ### コンテンツチェック
 
@@ -179,7 +242,7 @@ GenStudio for Performance Marketing は、各バリアントに関する[ブラ�
 
 ### レビューと承認
 
-組み込みの [ レビューと承認 ](/help/user-guide/approvals/overview.md) 機能を使用して、作成プロセス中にレビューを勧誘、レビューのコメントを追跡、承認を取得します。
+組み込みの [&#x200B; レビューと承認 &#x200B;](/help/user-guide/approvals/overview.md) 機能を使用して、作成プロセス中にレビューを勧誘、レビューのコメントを追跡、承認を取得します。
 
 コンテンツバリエーションの生成が完了したら、関係者の承認を得るためにドラフトを送信します。これにより、関係者はドラフトを保存して、マーケティング活動に実装で [!DNL Content] ます。
 
@@ -209,6 +272,6 @@ GenStudio for Performance Marketing は、各バリアントに関する[ブラ�
 
 ### バリアントを管理する
 
-GenStudio for Performance Marketingでは [ 個々のバリアントのセクションを包括的に制御 ](/help/user-guide/create/manage-variants.md) できます。
+GenStudio for Performance Marketingでは [&#x200B; 個々のバリアントのセクションを包括的に制御 &#x200B;](/help/user-guide/create/manage-variants.md) できます。
 
 単一のバリアントのセクションを改訂し、個々のセクションのコンテンツを再生成し、提案された編集内容を使用して、メッセージ、サイズ、アセットなどをキャンバス内で改善できます。
