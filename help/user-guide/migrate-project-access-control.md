@@ -62,7 +62,7 @@ Admin Consoleのプロジェクトリストは、既存のプロジェクトを�
 
 システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを参照できます。 プロジェクト間で参照しても、現在のプロジェクトにブランド参照が自動的に追加されるわけではありません。
 
-対応する管理タスクについては、[製品のプロビジョニング &#x200B;](product-provisioning.md)、[&#x200B; ユーザーの役割と権限](user-roles.md)および[&#x200B; ビジネスストレージ内のプロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)を参照してください。
+対応する管理タスクについては、[製品のプロビジョニング &#x200B;](product-provisioning.md)、[&#x200B; ユーザーの役割と権限](user-roles.md)および[&#x200B; ビジネスストレージ内のプロジェクトの管理](https://helpx.adobe.com/jp/enterprise/using/projects-in-business-storage.html)を参照してください。
 
 **[!UICONTROL 人を招待]** ダイアログで、招待を送信する前に、選択したグループとプロジェクトの役割を確認します。 次の例は、編集者の招待とコメンターの招待を示しています。
 

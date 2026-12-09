@@ -122,7 +122,7 @@ _プロジェクト_&#x200B;は、選択したユーザーがアセットを保�
 
 1. 「**[!UICONTROL 作成]**」をクリックします。 「_プロジェクトに招待_」ポップアップが開きます。
 
-_エンタープライズおよびチーム管理ガイド_&#x200B;の「[&#x200B; プロジェクトの管理](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html)」を参照してください。
+_エンタープライズおよびチーム管理ガイド_&#x200B;の「[&#x200B; プロジェクトの管理](https://helpx.adobe.com/jp/enterprise/using/projects-in-business-storage.html)」を参照してください。
 
 ## 手順5：ユーザーグループをプロジェクトに招待する
 

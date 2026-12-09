@@ -29,7 +29,7 @@ ht-degree: 1%
 ---
 # Adobe GenStudio for Performance Marketingのプロビジョニング
 
-Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview)で初期プロビジョニング タスクを実行します。 Admin Consoleから、Adobe システム管理者はGenStudio製品プロファイルにアクセスし、使用可能な製品ライセンスをユーザーに割り当てることができます。
+Adobe システム管理者は、[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)で初期プロビジョニング タスクを実行します。 Admin Consoleから、Adobe システム管理者はGenStudio製品プロファイルにアクセスし、使用可能な製品ライセンスをユーザーに割り当てることができます。
 
 >[!NOTE]
 >
@@ -45,7 +45,7 @@ Admin Consoleでは、商品プロファイルは、GenStudio for Performance Ma
 
 **GenStudio製品プロファイルにアクセスするには**
 
-1. ウェルカムメールの&#x200B;**開始** リンクをクリックして、[Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview)に移動します。
+1. ウェルカムメールの&#x200B;**開始** リンクをクリックして、[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)に移動します。
 
 1. Adobe IDを使用してAdmin Consoleにログインします。
 
@@ -77,7 +77,7 @@ GenStudio for Performance Marketing ユーザーロールの割り当てにつ�
 
 ユーザーを個別に追加することも、複数のユーザーのアカウント情報をインポートすることもできます。
 
-* [ユーザーを個別に管理](https://helpx.adobe.com/enterprise/using/manage-users-individually.html#add-users)
+* [ユーザーを個別に管理](https://helpx.adobe.com/jp/enterprise/using/manage-users-individually.html#add-users)
 
 * [複数ユーザーの管理/CSVの一括アップロード](https://helpx.adobe.com/jp/enterprise/using/bulk-upload-users.html)
 
