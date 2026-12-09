@@ -1,6 +1,6 @@
 ---
-title: GenStudio for Performance Marketingの概要  [!DNL Create]
-description: Adobe GenStudio for Performance Marketing [!DNL Create] のジェネレーティブ AI を使用して、高パフォーマンスのオンブランドコンテンツを迅速に生成します。
+title: GenStudio for Performance Marketing [!DNL Create]の概要
+description: Adobe GenStudio for Performance Marketing [!DNL Create]の生成AIを使用して、ブランドに即した効果的なコンテンツをすばやく生成できます。
 level: Beginner
 feature: Create Canvas, Create Prompt, Generative AI, Variant Generation, Content Generation
 exl-id: ca5ee31c-d2c2-42fb-a6bf-05fd63fe86d2
@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 90%
-
+source-wordcount: '985'
+ht-degree: 78%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 GenStudio for Performance Marketing [!DNL Create] は、Adobe GenAI の機能を活用して、マーケターや分散型チームが高パフォーマンスでブランドイメージに合致したエクスペリエンスを作成できるようにします。
 
+プロジェクトベースのアクセス制御が有効になっている場合は、リソースを選択してコンテンツを生成する前に、[&#x200B; プロジェクトを選択します](/help/user-guide/work-with-projects.md)。 Adobe Express キャンバスの既存のドラフトは、ストレージの移行を通じて保持されます。 HTML テンプレートで作成された既存のエクスペリエンスのドラフトは保持されず、ストレージ移行後に使用できなくなります。 Adobe Express キャンバスで割り当てられたドラフトを再開するには、関連するプロジェクトを使用します。 「[!UICONTROL 未割り当て]」というラベルが付いた保持ドラフトについては、[既存のドラフトをプロジェクトに割り当てる](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project)を参照してください。
+
 ![&#x200B; ホームを作成 &#x200B;](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-[!DNL Create] ホームは、チャネルセクション _所有メディア_、_有料メディア_ および _コンテンツ_）と、最近のドラフトおよび公開済みコンテンツをすべて表示する _最近使用したもの_ セクションで構成されています。 各チャネルセクションでは、特定のチャネルセットのコンテンツを作成できます。 例えば、_所有メディア_&#x200B;セクションに移動して、電子メールまたはバナーの作成を開始します。
+[!DNL Create] ホームは、チャネルセクション（_所有メディア_、_有料メディア_、_コンテンツ_）と、利用可能な最近のドラフトと公開されたコンテンツに関する&#x200B;_最近の_ セクションに分かれています。 各チャネルセクションでは、特定のチャネルセットのコンテンツを作成できます。 例えば、_所有メディア_&#x200B;セクションに移動して、電子メールまたはバナーの作成を開始します。
 
 [!DNL Create] を使用すると、次のチャネルのコンテンツを生成できます。
 

@@ -37,14 +37,16 @@ topic_v2:
     internal-label: Metadata
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1546'
+source-wordcount: '1592'
 ht-degree: 2%
 ---
 # アセットとエクスペリエンスの管理
 
 Adobe GenStudio for Performance Marketing [!DNL Content]は、デジタルマーケティングジャーニーで使用および再利用するために、ブランド承認済みアセットの管理を簡素化および強化します。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のコンテンツをアップロードまたは管理する前に、[目的のプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)を選択します。 編集または削除する前に、アイテムへのアクセスを確認してください。 外部リポジトリの選択は、プロジェクトの選択とは別の操作です。そのリポジトリのアクセス要件に従ってください。
 
 ## [!DNL Content] ギャラリー
 
@@ -70,7 +72,7 @@ Adobe GenStudio for Performance Marketing [!DNL Content]は、デジタルマー
 
 1. _[!DNL Content]_&#x200B;で、**[!UICONTROL Assets]**&#x200B;セクションを選択します。
 
-1. 「**[!UICONTROL 場所]**」リストからアセットリポジトリを選択するか、正しいアセットリポジトリを参照していることを確認します。 `GenStudio assets`は既定のリポジトリです。
+1. **[!UICONTROL 場所]** リストからアセットリポジトリをSelectするか、正しいアセットリポジトリを参照していることを確認します。 `GenStudio assets`は既定のリポジトリです。
 
    >[!IMPORTANT]
    >
@@ -82,7 +84,7 @@ Adobe GenStudio for Performance Marketing [!DNL Content]は、デジタルマー
 
    検索範囲を絞り込むほど、利用可能なフィルターオプションが少なくなります。 すべてのフィルターを削除するには、**[!UICONTROL すべてをクリア]**&#x200B;をクリックします。
 
-1. フルビューと詳細のリストを表示するには、アセットを選択します。
+1. Select アセットの全体像と詳細の一覧。
 
    **[!UICONTROL ダウンロード]** （下向き矢印）をクリックして、ローカルワークステーションでアセットを使用します。
 
@@ -92,7 +94,7 @@ Adobe GenStudio for Performance Marketing [!DNL Content]は、デジタルマー
 
 右側の&#x200B;_[!UICONTROL Assets]_ ギャラリーの上にある&#x200B;**[!UICONTROL 場所]** リストでは、接続されたAdobe Experience Manager （AEM） [!DNL Assets Content Hub] リポジトリから選択できます。
 
-![&#x200B; リポジトリの場所リスト &#x200B;](/help/assets/content-location-selection.png " コンテンツリポジトリの選択"){width="350"}
+![&#x200B; リポジトリの場所リスト &#x200B;](/help/assets/content-location-selection.png " コンテンツリポジトリのSelect"){width="350"}
 
 AEM リポジトリを選択すると、そのリポジトリのアセットのインベントリがギャラリーに表示され、これらのリポジトリの承認済みアセットをコンテンツ作成の入力として活用できます。 フィルターオプションが変更され、[!DNL AEM Assets Content Hub]で設定されたカテゴリが反映されます。
 
@@ -136,7 +138,7 @@ AEM リポジトリーでは、アセットの有効期限など、特定のラ�
 
 4. 見つけやすくするために、**詳細** セクションに&#x200B;_ブランド名_、_ペルソナ_、_地域_、_キーワード_&#x200B;などのオプションの詳細を追加します。
 
-   詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細を選択するか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
+   詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細をSelectするか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
 
    追加した詳細は、このアクションで追加したすべてのアセットに適用されます。
 
@@ -223,16 +225,16 @@ Adobe Expressを使用して、GenStudio for Performance Marketing内で画像�
 
 1. 更新された画像に問題がなければ、右上の「**[!UICONTROL コピーを保存]**」をクリックします。
 
-1. ファイル形式（JPGまたはPNG）を選択し、**[!UICONTROL コピーを保存]**&#x200B;をクリックします。
+1. ファイル形式（JPGまたはPNG）をSelectし、**[!UICONTROL コピーを保存]**&#x200B;をクリックします。
 
 1. _[!UICONTROL アセットのコピーを保存]_ ポップアップで、**[!UICONTROL アセット名]**&#x200B;を更新します。
 
-   - **[!UICONTROL 元のアセットと同じ詳細]**&#x200B;を選択して、アセットの詳細を新しい画像に引き継ぎます。
+   - Select **[!UICONTROL 元のアセットと同じ詳細]**&#x200B;を使用して、アセットの詳細を新しい画像に引き継ぎます。
 
    - 「**[!UICONTROL 詳細]**」セクションを展開して、ガイドラインおよびその他のメタデータを更新します。
 
    >[!TIP]
    >
-   >詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細を選択するか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
+   >詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細をSelectするか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
 
 1. 「**[!UICONTROL 保存]**」をクリックします。

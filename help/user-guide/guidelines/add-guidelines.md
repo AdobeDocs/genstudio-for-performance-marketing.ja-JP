@@ -40,18 +40,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ec5d89113f24b91b4d963124050eaf4bf1bf368
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 3023
+source-wordcount: '3065'
 ht-degree: 1%
-
 ---
-
 # ガイドラインの追加
 
 GenStudio for Performance Marketingでは、AIが生成したコンテンツがブランドアイデンティティに合わせてカスタマイズされるように、ユーザー定義のガイドラインを設定できます。 このページでは、使用可能な各ガイドラインを設定して使用する手順を説明します。 一般的な説明については、[&#x200B; ガイドラインの概要](/help/user-guide/guidelines/overview.md)を参照してください。
 
 GenStudio for Performance Marketingにガイドラインを追加することは、制作プロセスの重要なステップです。 効果的なアセットを作成するために、ユーザー定義のプロンプト、[&#x200B; アクセシビリティとコンテンツの確認](overview.md#compliance)、Adobeの生成AI テクノロジーとともに、コンテンツ制作プロセスに関するガイドラインを提供します。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のガイドラインを追加する前に、[目的のプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)を選択します。 システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを確認できます。
 
 ガイドラインは、ユーザー定義にするか、デフォルトガイドライン（[default [!DNL Brand]  チャネルガイドライン &#x200B;](/help/user-guide/guidelines/brands.md#default-channel-guidelines)など）として存在させることができます。
 
@@ -88,7 +88,7 @@ GenStudio for Performance Marketingにガイドラインを追加することは
 
    最大5つのPDF ファイルを最大500 MBまで添付できます。
 
-1. 「**[!UICONTROL ブランドを追加]**」を選択します。
+1. Select **[!UICONTROL ブランドを追加]**。
 
    Adobeの生成AI テクノロジーを使用して、GenStudio for Performance Marketingはアップロードされたドキュメントから情報を抽出し、ブランドの構築を開始します。 ブランドドキュメントから各ガイドラインを組み立てるたびに、ブランドボイス、チャネル、画像のガイドラインなどのブランド情報が表示されます。
 
@@ -100,9 +100,9 @@ GenStudio for Performance Marketingにガイドラインを追加することは
 
 **ブランドを手動で追加するには**:
 
-1. 「**[!UICONTROL ブランドを追加]**」ボタンを選択します。
+1. 「**[!UICONTROL ブランドを追加]**」ボタンをSelectします。
 1. **[!UICONTROL 手動でアップロード]**&#x200B;を選択し、_ブランド名を入力して、ブランドを追加する方法を選択_ ポップアップを表示します。
-1. 「**[!UICONTROL ブランドを追加]**」を選択します。
+1. Select **[!UICONTROL ブランドを追加]**。
 
    新しい空白のブランドが作成され、表示されます。
 
@@ -149,10 +149,10 @@ GenStudio for Performance Marketingにガイドラインを追加することは
 
 **[!DNL Brand]**&#x200B;のサムネール画像を手動で変更します。
 
-1. アクションメニューから「**[!UICONTROL サムネールを変更]**」を選択します。
+1. Select **[!UICONTROL 操作メニューからサムネール]**&#x200B;を変更します。
 1. 「_アップロード_」タブで新しい画像をアップロードします。
 1. _[!UICONTROL サムネールの変更]_&#x200B;で、アップロードした画像を変更します。
-1. **[!UICONTROL 更新]**&#x200B;を選択して、画像を[!DNL Brand] サムネール画像として保存します。
+1. Select **[!UICONTROL 更新]**&#x200B;を実行して、画像を[!DNL Brand] サムネール画像として保存します。
 
 [!DNL Brand]の[!UICONTROL &#x200B; ロゴ &#x200B;] タブビューで、既存の[!DNL Brand] ロゴを選択できます。 クリックしてロゴを開き、アクションメニューから「**[!UICONTROL ブランドサムネールとして使用]**」を選択します。
 
@@ -195,11 +195,11 @@ _[!DNL Brands]_&#x200B;ホームで、既に作成したブランドをクリッ
 1. **[!DNL Brands]**&#x200B;で、クリックして定義済みのブランドを開きます。
 1. 個々の詳細を表示したり、ガイドラインを変更したりするには、上部の[**[!UICONTROL &#x200B; ブランドボイスガイドライン &#x200B;]**](brands.md#brand-voice-guidelines)、[**[!UICONTROL 画像ガイドライン &#x200B;]**](brands.md#image-guidelines)、[**[!UICONTROL &#x200B; チャネルガイドライン &#x200B;]**](brands.md#channel-guidelines)、[**[!UICONTROL &#x200B; ロゴ &#x200B;]**](brands.md#logos)、または[**[!DNL Colors]**](brands.md#colors)をクリックします。
 1. ブランドロゴを管理するには、上部の[**[!UICONTROL &#x200B; ロゴ &#x200B;]**](brands.md#logos)をクリックし、アクションメニュー（3つのドット）をクリックします。
-   1. **[!UICONTROL 詳細を表示]**&#x200B;を選択して、_形式_&#x200B;や&#x200B;_サイズ_&#x200B;など、[!DNL Brand]の情報を表示します。
-   1. 「**[!UICONTROL ダウンロード]**」を選択して、ロゴをダウンロードします。
-   1. [**[!UICONTROL &#x200B; ブランドサムネールとして使用]](#change-brand-thumbnail)を選択して、ロゴをサムネール画像として設定します。
-   1. 「**[!UICONTROL 名前を変更]**」を選択して、ロゴの名前を変更します。
-   1. 「**[!UICONTROL 削除]**」を選択して、ロゴを削除します。
+   1. Select **[!UICONTROL 詳細を表示]**&#x200B;して、_形式_&#x200B;や&#x200B;_サイズ_&#x200B;など、[!DNL Brand]の情報を表示します。
+   1. Select **[!UICONTROL ロゴをダウンロードするには、]**&#x200B;をダウンロードしてください。
+   1. Select [**[!UICONTROL &#x200B; ブランドサムネールとして使用]](#change-brand-thumbnail)して、ロゴをサムネール画像として設定します。
+   1. Select **[!UICONTROL ロゴの名前を変更するには、]**&#x200B;の名前を変更します。
+   1. Select **[!UICONTROL Delete]**&#x200B;でロゴを削除します。
 1. 既存のブランドの名前を変更するには、タイトルをクリックして新しいタイトルを入力します。
 1. 既存のブランドを複製するには、_[!DNL Brands]_&#x200B;アクションメニューから「**[!UICONTROL 複製]**」を選択します。
    1. 「_ブランドを複製_」ポップアップにブランド名を入力し、「**[!UICONTROL ブランドを複製]**」をクリックします。
@@ -234,7 +234,7 @@ GenStudio for Performance Marketingに[!DNL Persona]を追加すると、作成�
 
    最大5つのPDFまたはDOC ファイルを最大500 MBまで添付できます。
 
-1. 「**[!UICONTROL ペルソナを追加]**」を選択します。
+1. Select **[!UICONTROL ペルソナを追加]**。
 
    Adobeの生成AI テクノロジーを使用して、GenStudio for Performance Marketingはアップロードされたドキュメントから情報を抽出し、ペルソナの作成を開始します。 ペルソナドキュメントの各ガイドラインを組み立てると、ペルソナの声、チャネル、画像のガイドラインなどの詳細が表示されます。
 
@@ -246,7 +246,7 @@ GenStudio for Performance Marketingに[!DNL Persona]を追加すると、作成�
 
 **ペルソナを手動で追加するには**:
 
-1. 「**[!UICONTROL ペルソナを追加]**」ボタンを選択し、**[!UICONTROL 手動で追加]**&#x200B;を選択します。
+1. 「**[!UICONTROL ペルソナを追加]**」ボタンをSelectし、**[!UICONTROL 手動で追加]**&#x200B;を選択します。
 1. 「**[!UICONTROL 続行]**」をクリックします。
 
    様々なオプションガイドラインと画像を入力して、ペルソナを構築できます。
@@ -284,13 +284,13 @@ GenStudio for Performance Marketingに[!DNL Persona]を追加すると、作成�
 1. リストを確認する： 確認された各セグメントに対して、完全なペルソナカードの生成が開始されます。
 1. ペルソナカードは、完了時にライブラリに表示されます。 コンテンツ生成で使用する前に、各ペルソナを確認し、編集します。
 
-### [!DNL Personas]を管理
+### [!DNL Personas] の管理
 
 _[!DNL Personas]_&#x200B;ホームでは、既に作成した&#x200B;[!DNL Persona]&#x200B;**を**&#x200B;開いて編集またはレビューするか、リストから&#x200B;**ペルソナを削除**&#x200B;できます。
 
-- [!DNL Personas] アクションメニューから「**[!UICONTROL 開く]**」を選択して、既存のペルソナを修正およびレビューします。
-- [!DNL Personas] アクションメニューから&#x200B;**[!UICONTROL 削除]**&#x200B;を選択し、ペルソナを&#x200B;**削除**&#x200B;します。
-- 「[!DNL Personas]」アクションメニューから「**[!UICONTROL 名前を変更]**」を選択し、**ペルソナの名前を変更**&#x200B;します。
+- [!DNL Personas] アクションメニューから&#x200B;**[!UICONTROL Select]**&#x200B;を開いて、既存のペルソナを修正およびレビューします。
+- Select **[!UICONTROL 削除]** （[!DNL Personas] アクションメニューから&#x200B;**削除** ペルソナへ）。
+- Select **[!UICONTROL アクション メニューから]**&#x200B;の名前を[!DNL Personas]から&#x200B;**ペルソナの名前を**&#x200B;に変更します。
 
 ## [!DNL Products] の追加
 
@@ -313,14 +313,14 @@ GenStudio for Performance Marketingに[!DNL Product]を含めると、特定の�
 
 [[!DNL Products]](/help/user-guide/guidelines/products.md) を参照してください。
 
-1. 「**[!UICONTROL 製品を追加]**」ボタンを選択します。
+1. 「**[!UICONTROL 商品を追加]**」ボタンをSelectします。
 1. **[!UICONTROL ファイルをアップロード]**&#x200B;を選択し、_製品を追加する方法を選択_ ポップアップに製品名を入力します。
 1. 「**[!UICONTROL 続行]**」を選択します。
 1. 商品ガイドラインドキュメントを参照して、製品を追加&#x200B;_[!UICONTROL ポップアップに添付またはドラッグします。]_
 
    最大5つのPDFまたはDOC ファイルを最大500 MBまで添付できます。
 
-1. 「**[!UICONTROL 製品を追加]**」を選択します。
+1. Select **[!UICONTROL 商品を追加]**。
 
    Adobeの生成AIを利用して、GenStudio for Performance Marketingがアップロードしたドキュメントを分析し、商品プロファイルを構築します。 製品ドキュメントの各ガイドラインが処理されると、製品の説明、価値提案、メッセージの好みなどの情報が表示されます。
 
@@ -332,7 +332,7 @@ GenStudio for Performance Marketingに[!DNL Product]を含めると、特定の�
 
 **製品を手動で追加するには**:
 
-1. 「**[!UICONTROL 製品を追加]**」ボタンを選択し、**[!UICONTROL 手動で追加]**&#x200B;を選択します。
+1. 「**[!UICONTROL 商品を追加]**」ボタンをSelectし、**[!UICONTROL 手動で追加]**&#x200B;を選択します。
 1. 「**[!UICONTROL 続行]**」をクリックします。
 
    さまざまなオプション情報を入力して、製品を構築できます。
@@ -368,13 +368,13 @@ GenStudio for Performance Marketingに[!DNL Product]を含めると、特定の�
 1. リストを確認する： 確認された各製品の完全な製品詳細の生成が開始されます。
 1. 商品がライブラリに表示されます。 コンテンツ生成で各製品を使用する前に、レビューし、編集します。
 
-### [!DNL Products]を管理
+### [!DNL Products] の管理
 
 _[!DNL Products]_&#x200B;ホームでは、既に作成した&#x200B;[!DNL Product]&#x200B;**を**&#x200B;開いて編集またはレビューするか、リストから&#x200B;**製品**&#x200B;を削除できます。
 
-- [!DNL Products] アクションメニューから「**[!UICONTROL 開く]**」を選択して、既存の製品を修正およびレビューします。
-- [!DNL Products] アクションメニューから&#x200B;**[!UICONTROL 削除]**&#x200B;を選択して、製品を&#x200B;**削除**&#x200B;します。
-- 「[!DNL Products]」アクションメニューから「**[!UICONTROL 名前を変更]**」を選択し、製品の「**名前を変更**」を選択します。
+- [!DNL Products] アクションメニューから&#x200B;**[!UICONTROL Select]**&#x200B;を開いて、既存の商品を修正およびレビューします。
+- Select **[!UICONTROL 製品を[!DNL Products] アクションメニューから**&#x200B;削除&#x200B;**に]**&#x200B;削除します。
+- Select **[!UICONTROL 製品の名前を[!DNL Products] アクションメニューから**&#x200B;製品の名前を&#x200B;**に変更]**&#x200B;します。
 
 ## [!DNL Audiences] の追加
 
@@ -399,7 +399,7 @@ _[!DNL Products]_&#x200B;ホームでは、既に作成した&#x200B;[!DNL Produ
 1. [&#x200B; ワークフロー&#x200B;_[!DNL Create]_&#x200B;でテンプレートを選択し、**[!UICONTROL 使用]**&#x200B;ボタンをクリックしてドラフトを開きます。](../create/overview.md#templates)
 1. パラメーターリストで、_[!UICONTROL Audience]_ ドロップダウンをクリックして、使用可能なすべてのオーディエンスを表示します。
    ペルソナのパラメーターペインの![&#x200B; オーディエンスドロップダウン &#x200B;](./audience-dropdown.png){width=450}
-1. リストから割り当てるオーディエンスを選択します。 [!DNL Persona]が選択されている場合、システムは、選択した[!DNL Persona]に一致する推奨オーディエンスを提案します。
+1. リストから割り当てるオーディエンスをSelectに追加します。 [!DNL Persona]が選択されている場合、システムは、選択した[!DNL Persona]に一致する推奨オーディエンスを提案します。
 1. 「**[!UICONTROL オーディエンスの詳細を表示]**」をクリックして、選択したオーディエンスに対して生成された拡張された説明とメッセージの環境設定を表示します。 オーディエンスの詳細がコンテンツの生成に反映されるため、クリエイティブがターゲットセグメントの特定の特性や好みに即していることを確認できます。
    ![&#x200B; オーディエンスの詳細ペイン &#x200B;](./audience-details.png){width=450}
 

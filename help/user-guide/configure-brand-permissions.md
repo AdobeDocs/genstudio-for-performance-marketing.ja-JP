@@ -29,22 +29,26 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '801'
 ht-degree: 4%
 ---
 # [!DNL Brand]権限の割り当て
 
-デフォルトでは、GenStudio システム管理者は[!DNL Brands]を作成および編集できます。 コンテンツエディターと共同作業者の役割には編集と作成の権限がありますが、システム管理の権限は必要ありません。
+>[!IMPORTANT]
+>
+>この手順とそのビデオは、プロジェクトベースのアクセス制御を持つ組織では非推奨です。 以下の個別のブランド権限の設定手順は、そのモデルに対して必要ではなくなりました。
 
-これらの[!DNL Brand]関連の使用権限をコンテンツエディターおよび共同作業者に付与するには、Adobe システム管理者がAdobe Admin Consoleでさらに設定タスクを実行する必要があります。 _Enterprise and Teams管理ガイド_&#x200B;の[Adobe Admin Console](https://helpx.adobe.com/jp/enterprise/using/admin-console.html#Overview)を参照してください。
+[!DNL GenStudio for Performance Marketing]のプロジェクト ベースのアクセス制御を使用すると、システム マネージャーは、アクセス可能なあらゆるプロジェクトでブランド ガイドラインを作成および公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを確認できます。
+
+現在のプロジェクトベースのガイダンスには、[&#x200B; ユーザーの役割と権限](user-roles.md#project-access)、[&#x200B; プロジェクトの操作](work-with-projects.md)、[&#x200B; ブランド &#x200B;](guidelines/brands.md)を使用します。 既存の組織の移行については、[&#x200B; プロジェクトベースのアクセス制御への移行](migrate-project-access-control.md)を参照してください。
+
+残りの手順では、プロジェクトベースのアクセス制御の前のレガシー設定について説明します。 有効な組織には使用しないでください。 組織が移行していない場合は、Adobe アカウントチームで該当する設定を確認します。
 
 ユーザーとユーザーグループの追加は、Admin Consoleを通じて管理される使用権限を持つすべてのAdobe製品に共通する基本的な作業です。 ユーザー管理の概要とユーザーとユーザーグループを追加する手順については、_Enterprise and Teams管理ガイド_&#x200B;の[Adobe Admin Console ユーザー](https://helpx.adobe.com/jp/enterprise/using/users.html)を参照してください。
 
-このビデオのチュートリアルを見るか、以下の手順に従います。
-
->[!VIDEO](https://video.tv.adobe.com/v/3474998?captions=jpn&learn=on&enablevpops)
+非推奨のビデオは、ここには埋め込まれなくなりました。 代わりに、リンクされたプロジェクトベースのガイダンスを使用してください。
 
 ## 手順1：ユーザーグループの作成
 
@@ -72,9 +76,9 @@ _エンタープライズおよびTeams管理ガイド_&#x200B;の「[&#x200B; �
 
 1. 「_割り当てられた製品プロファイル_」タブで、「**[!UICONTROL プロファイルを割り当て]**」をクリックします。 _製品とプロファイルを割り当て_ ポップアップが開きます。
 
-1. 「_製品を選択_」リストから「`Adobe GenStudio`」を選択します。
+1. Select `Adobe GenStudio` （_Select製品_ リスト）。
 
-1. 「**[!UICONTROL 適用]**」をクリックします。 _製品プロファイルを選択_ ポップアップが開き、Adobe GenStudioに関連付けられた製品プロファイルが表示されます。
+1. 「**[!UICONTROL 適用]**」をクリックします。 _Select製品プロファイル_ ポップアップが開き、Adobe GenStudioに関連付けられた製品プロファイルが表示されます。
 
 1. 「`Adobe GenStudio system manager`」を選択します。
 
@@ -96,7 +100,7 @@ _エンタープライズおよびTeams管理ガイド_&#x200B;の「[製品プ�
 
 1. _Admin Console_&#x200B;から、**[!UICONTROL Users]** > **[!UICONTROL User Groups]**&#x200B;に移動します。
 
-1. 前に作成したユーザーグループの名前を選択します。 _このユーザーグループにユーザーを追加_ ポップアップが開きます。
+1. Select以前に作成したユーザーグループの名前。 _このユーザーグループにユーザーを追加_ ポップアップが開きます。
 
 1. ユーザー名または電子メールアドレスを使用して、新規または既存のユーザーを追加します。 既存のユーザーの名前またはメールアドレスを入力すると、このIMS組織に属する既知のユーザーの名前に一致する名前がこのフィールドに自動的に入力されます。 ユーザーグループの管理について詳しくは、_エンタープライズおよびTeams管理ガイド_&#x200B;の[&#x200B; ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)を参照してください。
 

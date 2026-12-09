@@ -39,18 +39,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d94ff1dbb6f030f0fae6eaacdbb3600c0e09c580
-workflow-type: ht
-source-wordcount: 505
-ht-degree: 100%
-
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '546'
+ht-degree: 92%
 ---
-
 # GenStudio for Performance Marketing ガイドライン
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502932?captions=jpn&learn=on)
 
 GenStudio for Performance Marketing ガイドラインでは、システムへのアップロードまたは手動での追加が可能です。これにより、ユーザーはブランドアイデンティティの本質を取得したブランドガイドラインを確立できます。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のガイドラインを作成する前に、[&#x200B; プロジェクトを選択してください](/help/user-guide/work-with-projects.md)。 システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開できます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを確認できます。
 
 次のガイドラインは、AI 生成コンテンツをブランドアイデンティティやアクセシビリティの仕様に合わせてカスタマイズし、効果的なコンテンツのパーソナライゼーションを実現するのに役立ちます。
 

@@ -38,16 +38,16 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 386
-ht-degree: 100%
-
+source-wordcount: '425'
+ht-degree: 88%
 ---
-
 # Adobe GenStudio for Performance Marketing Campaigns
 
 GenStudio for Performance Marketing [!DNL Campaigns] は、マーケティングイニシアチブまたは&#x200B;_キャンペーン_&#x200B;の開発とデプロイメントを高速化します。 [!DNL Campaigns] のコンポーネントには、ブランドに準拠した画像やテキストなど、GenStudio for Performance Marketing の AI 生成ワークフローによる作成、承認、管理に役立つアセットやエクスペリエンスが含まれます。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のキャンペーンとそのリソースを操作する前に、[目的のプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)を選択します。 移行時に、再整理する前に、キャンペーンのリンクされたブランド、製品、ペルソナ、エクスペリエンスを管理者に確認するように依頼します。
 
 [!DNL Campaigns] ワークフローには、次の機能が用意されています。
 
@@ -55,7 +55,7 @@ GenStudio for Performance Marketing [!DNL Campaigns] は、マーケティング
 
 * GenStudio for Performance Marketing に作成または読み込まれる、すべてのアセットとエクスペリエンスの調整
 
-* [!DNL Campaigns] タイムラインビューからの、組織のすべてのキャンペーンの一元的な表示
+* [!DNL Campaigns] タイムラインビューから利用可能なキャンペーンの一元表示
 
 ## Campaigns のユースケース
 

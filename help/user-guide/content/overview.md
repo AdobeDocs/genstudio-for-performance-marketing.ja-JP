@@ -29,70 +29,125 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '414'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '456'
+ht-degree: 90%
 ---
 # Adobe GenStudio for Performance Marketing [!DNL Content]
 
 GenStudio for Performance Marketing [!DNL Content] は、すべてのブランド承認済みアセット、エクスペリエンス、テンプレートを保存、検索、共有するための一元的な場所を提供します。 生成 AI を使用して、コンテンツの編集やリミックス、コンテンツの使用状況やセンチメントに関するインサイトの取得、既存アセットの更新や再利用を行うことができます。
 
+プロジェクトベースのアクセス制御が有効になっている場合は、プロジェクト範囲のコンテンツを参照または管理する前に、[&#x200B; アクティブなプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)を確認してください。 プロジェクトメンバーシップでは、各タスクのあらゆるアイテムや権限に自動的にアクセスできるわけではありません。 想定されるコンテンツが利用できない場合は、項目のアクセスを確認します。
+
 ## [!DNL Content] のユースケース
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md#search">
-         <img alt="拡大鏡" src="../../assets/icons/icon-search.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md#search-content">
-         <strong>コンテンツを検索</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md">
-         <img alt="プラス記号付きの画像" src="../../assets/icons/icon-addContent.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md">
-         <strong>アセットを追加</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/asset-details.md#edit-in-express">
-         <img alt="Adobe Express で編集" src="../../assets/icons/icon-editExpress.png">
-      </a>
-      <p>
-         <a href="../content/asset-details.md#edit-in-express">
-         <strong>Adobe Express でアセットを編集</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/customize-template.md">
-         <img alt="アセットに関する稲妻" src="../../assets/icons/icon-template.png">
-      </a>
-      <p>
-         <a href="../templates/customize-template.md">
-         <strong>テンプレートをカスタマイズ</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/use-templates.md">
-         <img alt="プラス記号付きのアセット関する稲妻" src="../../assets/icons/icon-addTemplate.png">
-      </a>
-      <p>
-         <a href="../templates/use-templates.md#upload-a-template">
-         <strong>テンプレートをアップロード</strong>
-         </a>
-      </p>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md#search">
+
+         <img alt="拡大鏡" src="../../assets/icons/icon-search.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md#search-content">
+
+         <strong>コンテンツを検索</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md">
+
+         <img alt="プラス記号付きの画像" src="../../assets/icons/icon-addContent.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md">
+
+         <strong>アセットを追加</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/asset-details.md#edit-in-express">
+
+         <img alt="Adobe Express で編集" src="../../assets/icons/icon-editExpress.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/asset-details.md#edit-in-express">
+
+         <strong>Adobe Express でアセットを編集</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/customize-template.md">
+
+         <img alt="アセットに関する稲妻" src="../../assets/icons/icon-template.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/customize-template.md">
+
+         <strong>テンプレートをカスタマイズ</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/use-templates.md">
+
+         <img alt="プラス記号付きのアセット関する稲妻" src="../../assets/icons/icon-addTemplate.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/use-templates.md#upload-a-template">
+
+         <strong>テンプレートをアップロード</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+</tr>
+
 </table>
 
 ## [!DNL Content] の機能

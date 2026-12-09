@@ -38,12 +38,14 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1696'
 ht-degree: 2%
 ---
 # テンプレートの操作
+
+プロジェクトベースのアクセス制御が有効になっている場合は、[&#x200B; エクスペリエンスを作成する前に、プロジェクト &#x200B;](/help/user-guide/work-with-projects.md)を選択し、必要なテンプレートが使用可能であることを確認します。 共有テンプレートがアクティブなプロジェクトによって所有されている、またはプロジェクトを切り替えることで共有が変更されると仮定しないでください。
 
 GenStudio for Performance Marketingを使用すると、コンテンツ制作者は&#x200B;_テンプレート_&#x200B;を使用して、ブランドに即したマーケティングコンテンツを迅速に作成できます。 テンプレートを利用すれば、事前に設定されたレイアウトやデザイン要素をベースにコンテンツを作成するための時間と労力を大幅に削減できます。 開始するには、[!DNL Content]でカスタムテンプレートをアップロードするか、[!DNL Create]でスターターテンプレートを使用します。 [&#x200B; スターターテンプレート &#x200B;](/help/user-guide/templates/starter-templates.md)を使用すると、標準デザインをすばやく開始できます。また、カスタムテンプレートを使用すると、独自のデザインとレイアウトを使用できます。
 

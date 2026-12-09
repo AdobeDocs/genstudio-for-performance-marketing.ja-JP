@@ -45,9 +45,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '732'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # アセットの詳細
@@ -55,6 +55,8 @@ ht-degree: 1%
 Adobe GenStudio for Performance Marketingは、見つけやすさとパフォーマンス追跡のために、承認済みコンテンツと豊富なメタデータを保存します。
 
 各アセット（エクスペリエンスとテンプレートを含む）には、コンテンツのパフォーマンスを識別、追跡、使用、学習するのに役立つ&#x200B;_詳細_ （メタデータ）が関連付けられています。
+
+プロジェクトベースのアクセス制御が有効になっている場合は、編集可能なメタデータを変更する前に、[&#x200B; アクティブなプロジェクト &#x200B;](/help/user-guide/work-with-projects.md)とその項目へのアクセスを確認してください。 コンテンツが見つからない場合は、メタデータが見つからない場合ではなく、プロジェクトコンテキストまたはアクセスの問題を示している可能性があります。
 
 **アセットの詳細を表示するには**:
 
@@ -102,7 +104,7 @@ Adobe GenStudio for Performance Marketingは、見つけやすさとパフォー
 
 1. **[!UICONTROL 詳細を編集]** （鉛筆）をクリックして、アセット、エクスペリエンス、またはテンプレートのメタデータを編集します。
 
-   詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細を選択するか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
+   詳細を確認すればするほど、GenStudio for Performance Marketingの優れた機能をより実感できます。 リストから1つ以上の詳細をSelectするか、キーワードなど、該当する場合は新しい詳細を入力します。 追加した各詳細は、リストの下に表示されます。 **`x`**&#x200B;をクリックして詳細を削除します。
 
 ### メタデータの詳細
 

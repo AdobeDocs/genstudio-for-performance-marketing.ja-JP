@@ -44,10 +44,10 @@ level_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '665'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '719'
+ht-degree: 78%
 ---
 # Adobe GenStudio for Performance Marketing の基本を学ぶ
 
@@ -63,7 +63,13 @@ GenStudio for Performance Marketing は、ブランドやマーケットに関�
 
 システムマネージャーは、組織固有の情報を入力またはアップロードして、Adobe GenStudio for Performance Marketing を設定します。 この準備により、コンテンツ編集者や共同作業者は、生成 AI 機能を効果的に使用してキャンペーンアセットを作成およびレビューできます。 アドビのシステム管理者が組織の製品インスタンスをプロビジョニングし、GenStudio システムマネージャーに権限を割り当てると、その GenStudio システムマネージャーは、ガイドラインを使用して製品の基になる生成 AI フレームワークを準備できます。
 
-### 手順 1：ガイドラインを追加
+### 手順1：作業状況の確認
+
+[製品のプロビジョニング &#x200B;](product-provisioning.md)から開始します。 組織でプロジェクトベースのアクセス制御が有効になっている場合は、ガイドラインを作成する前に、作業するプロジェクトを確認します。 [&#x200B; プロジェクトの操作](work-with-projects.md)を参照してください。
+
+既存の組織がプロジェクトベースのアクセス制御に移行する場合は、[管理者の移行ガイダンス &#x200B;](migrate-project-access-control.md)を使用して、Adobe アカウントチームと設定を調整します。 初回設定の一環として既存のリソースを再作成しないでください。
+
+### 手順2：ガイドラインの追加
 
 ブランド[ガイドライン](/help/user-guide/guidelines/overview.md)は、ブランドの特性を取得します。 GenStudio for Performance Marketing の基にとなる生成 AI 機能は、これらのガイドラインを使用して、コンテンツ生成をガイドするガードレールを確立します。 [[!DNL Brands]  ガイドライン](/help/user-guide/guidelines/brands.md)ドキュメントをアップロードするか、ブランド情報を手動で入力できます。
 
@@ -82,15 +88,7 @@ GenStudio for Performance Marketing は、ブランドやマーケットに関�
 
 GenStudio システムマネージャーは、組織の特定のブランド要件を手動で入力またはアップロードして、製品の基になる生成 AI フレームワークを準備できます。 組織のブランドガイドラインの設定は 1 回限りのアクションですが、組織の変動、成長、マーケット環境の変化に基づいて、ガイドラインを修正および強化する場合があります。
 
-### 手順 2：GenStudio [!DNL Brands] 用の Adobe Admin Console プロジェクトを設定
-
-共同作業者が [!DNL Brands] を編集または作成できる前に、システム管理者は追加の設定タスクを完了する必要があります。 アドビのシステム管理者は、Adobe Admin Console で次のタスクを実行します。
-
-* [!DNL Brands] の使用権限を編集および作成する必要があるすべてのユーザーを含む、新しいユーザーグループを作成する。
-
-* Adobe Admin Console で新規プロジェクトを作成する。
-
-[ブランド権限の割り当て](configure-brand-permissions.md)を参照してください。
+プロジェクトベースのアクセス制御により、システムマネージャーは、アクセス可能なあらゆるプロジェクトでブランドガイドラインを作成し、公開することができます。 ユーザーは、招待されたプロジェクト全体で公開されたブランドを確認できます。 このモデルでは、以前の個別のブランド権限の設定手順は必要ありません。 [&#x200B; ブランド &#x200B;](/help/user-guide/guidelines/brands.md)を参照してください。
 
 ### 手順 3：テンプレートをアップロード
 
@@ -100,7 +98,7 @@ GenStudio システムマネージャーは、組織の特定のブランド要�
 
 ### 手順 4：承認済みアセットをアップロード
 
-[!DNL Content] の承認済みアセットは、GenStudio for Performance Marketing のすべての編集者が使用できます。 コンテンツ編集者が新しいエクスペリエンスやアセットを作成する際に使用する [!DNL Content] にアセットを入力できます。
+コンテンツエディターが新しいエクスペリエンスやアセットの作成に使用する承認済みアセットを[!DNL Content]に入力します。 プロジェクトベースのアクセス制御が有効になっている組織では、別の編集者がアセットを使用できることを想定する前に、プロジェクトとアイテムのアクセスを確認してください。
 
 [承認済みアセットのアップロード](/help/user-guide/content/manage-assets.md)を参照してください。
 
