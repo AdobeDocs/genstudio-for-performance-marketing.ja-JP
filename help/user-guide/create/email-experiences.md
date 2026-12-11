@@ -67,7 +67,7 @@ Content creators and marketers can produce brand-consistent email experiences in
 
 ## マルチセクションメール
 
-メール体験には、さまざまなセクションが含まれているため、ブランドや目標に合わせて完全にカスタマイズすることができます。 [&#x200B; セクション &#x200B;](/help/user-guide/create/create-email-experience.md#add-parameters)ごとに [!DNL Products] とビジュアルアセットを選択し、[構造化プロンプト &#x200B;](/help/user-guide/effective-prompts.md#structured-prompts)を使用して独自のコンテンツを作成します。 各セクションは、1つのビジュアルアセットをサポートしています。
+メール体験には、さまざまなセクションが含まれているため、ブランドや目標に合わせて完全にカスタマイズすることができます。 [Select [!DNL Products] と各セクション &#x200B;](/help/user-guide/create/create-email-experience.md#add-parameters)のビジュアルアセットを使用し、[構造化プロンプト &#x200B;](/help/user-guide/effective-prompts.md#structured-prompts)を使用して独自のコンテンツを作成します。 各セクションは、1つのビジュアルアセットをサポートしています。
 
 複数セクションのテンプレートを作成する方法については、[&#x200B; セクションを使用したテンプレートのカスタマイズ &#x200B;](/help/user-guide/templates/customize-template.md#sections-or-groups)を参照してください。
 

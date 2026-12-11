@@ -1,14 +1,6 @@
 ---
 name: polish-release-notes
-description: ""
-notes: refines only newly added
-source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
-workflow-type: tm+mt
-source-wordcount: '630'
-ht-degree: 0%
-
----
-
+description: エディトリアルポリッシュパス Adobe GenStudio for Performance Marketing リリースノート：help/user-guide/release-notes.mdの現在の## YYYY.MM {#latest} ブロックの下に新しく追加された### サブセクションのみを調整します。 コピーライターのトーン（メリット・フォワード、精力的だが正確）、段落ごとに2～3文、手順のハウツーなし。 ExL ショートコードとドキュメントリンクを保持します。---
 
 # ポーランド語のGenStudio リリースノート
 
@@ -52,7 +44,7 @@ ht-degree: 0%
 
 - **主な目的**&#x200B;がスケジュールまたはロールアウトのステータス（**GA**、**限定リリース**、**Summit**&#x200B;など）である場合、**これらの**&#x200B;斜体&#x200B;**行または**&#x200B;末尾の斜体&#x200B;**を完全に**&#x200B;削除します。
 - **製品の動作を記述する通常の（非イタリックの）文章を**&#x200B;削除しないでください。免責事項として&#x200B;**イタリック**&#x200B;で設定されたスケジューリングコピーのみです。
-- **機能がBetaの場合、**&#x200B;[!BADGE &#x200B; Beta &#x200B;]&#x200B;**ブロックを**&#x200B;保持します。バッジはBetaでサポートされているパターンであり、別の斜体のスケジュール行ではありません。
+- **機能がBetaの場合、**[!BADGE &#x200B; Beta &#x200B;]**ブロックを**&#x200B;保持します。バッジはBetaでサポートされているパターンであり、別の斜体のスケジュール行ではありません。
 - 削除した後、段落が不自然に始まったり終わったりした場合は、**周囲の段落を締め付けます**。ユーザーが明示的に尋ねない限り、削除された斜体を新しいスケジュール文に置き換えないでください。
 
 ## 保存（構造的にストリップまたは書き換えしないでください）
@@ -81,3 +73,8 @@ ht-degree: 0%
 
 - [examples.md](examples.md) — ビフォーアフターパターン。
 - [generate-release-notes](../generate-release-notes/SKILL.md) – 作成、アーカイブ、Beta バッジ、リンク。
+source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
+workflow-type: tm+mt
+source-wordcount: 680
+ht-degree: 0%
+---
