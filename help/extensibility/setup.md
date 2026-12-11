@@ -44,7 +44,7 @@ GenStudio for Performance Marketing向け拡張可能アプリの開発者は、
 
 ## 環境の設定
 
-開発者は、Adobe App Builderを使用して、GenStudio for Performance Marketing用のカスタムアドオンを構築します。 Adobe Creative エクスペリエンス製品用のカスタムアプリを初めて開発する場合は、Adobe App Builder フレームワークを熟知してください。 チュートリアルとディスカッションについては、[App Builder ドキュメント ](https://developer.adobe.com/app-builder/docs/overview/?lang=ja)を参照してください。
+開発者は、Adobe App Builderを使用して、GenStudio for Performance Marketing用のカスタムアドオンを構築します。 Adobe Creative エクスペリエンス製品用のカスタムアプリを初めて開発する場合は、Adobe App Builder フレームワークを熟知してください。 チュートリアルとディスカッションについては、[App Builder ドキュメント &#x200B;](https://developer.adobe.com/app-builder/docs/overview/?lang=ja)を参照してください。
 
 ### 開発のためのツール
 
